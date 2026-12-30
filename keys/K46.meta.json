@@ -1,0 +1,21 @@
+{
+  "key_id": "K46",
+  "generation": 1,
+  "salt": "0fd239307c1788582bdf335520d1baf2",
+  "owner_name": "bb",
+  "owner_uid": "3ca3da23-d8c2-4e42-a7d1-1001ca920641",
+  "base_fp": "8771f633ed1c",
+  "server_repo": "lixinyu-husn/cloud-open-28",
+  "envelope": "keys/K46-gen1.enc",
+  "cron": "45 */2 * * *",
+  "concurrency_group": "eternal-K46",
+  "triad_group": "T16",
+  "triad_role": "A",
+  "peers": [
+    "K47",
+    "K48",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
